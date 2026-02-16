@@ -59,32 +59,34 @@ Unified CLI for OpenAI, Anthropic, Ollama. Sessions, cost tracking, model compar
 </td>
 <td width="50%">
 
-**agent-memory** 🧠 *(coming soon)*
-> Persistent memory for AI agents that actually works.
+**[agentbrowser](https://github.com/anderturing-debug/agentbrowser)** 🌐
+> Give your AI agents a real browser.
 
-`python` `sqlite` `embeddings`
+`python` `playwright` `async` `stealth`
 
-Local-first memory system. Vector search + conversation history + knowledge graphs. No cloud required.
+Playwright-based browser control for AI agents. Smart element finding, anti-detection, LLM-friendly page summaries.
 
 </td>
 </tr>
 <tr>
 <td width="50%">
 
-**promptbench** ⚡ *(coming soon)*
-> Benchmark prompts across models like a scientist.
+**[linkedin-cli](https://github.com/anderturing-debug/linkedin-cli)** 💼
+> LinkedIn from your terminal.
 
-`python` `statistics`
+`python` `playwright` `sqlite` `rich`
 
-Run the same prompt across 10 models, get statistical comparisons. Stop guessing which model is better.
+Post, comment, connect, analyze — all from CLI. Free alternative to $80/mo SaaS tools.
 
 </td>
 <td width="50%">
 
-**more cooking...** 🍳
-> I ship weekly. Watch this space.
+**[reviewbot](https://github.com/anderturing-debug/reviewbot)** 🔍
+> AI code reviews that understand your codebase.
 
-Follow me if you like tools that respect your time and your machine.
+`python` `tree-sitter` `anthropic` `github-action`
+
+Tree-sitter parsing, dependency graphs, context-aware reviews. Ships as CLI + GitHub Action.
 
 </td>
 </tr>
